@@ -15,3 +15,6 @@ Examples:
   }
 }
 ```
+Here I modify the: 
+- Damage attribute and set it as 100.
+- Attack speed attribute and set it as
