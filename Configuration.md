@@ -39,15 +39,21 @@ It contains a bunch of default examples:
   }
 }
 ```
-
-
+The format is:
+```
+"ModID:ItemID": {
+    "AnyPossibleAttribute": -340282346638528859811704183484516925440; (Float minimum value)
+    "AnyPossibleAttribute": 340282346638528859811704183484516925440; (Float maximum value)
+  }
+```
+Any number between those max and min are acceptable. 
 ### Rules
 
 You can add as many attributes as you want, but you can't repeat them.
 
 For metadata do ModID:ItemID:MetadataNumber. See examples for reference.
 
-There is no set maximum or minimum value (other than Float max and min value), negative values will work, but not for Attack Damage, Flying Speed, and Follow Range attributes.
+Negative values will work, but not for Attack Damage, Flying Speed, and Follow Range attributes.
 
 Movement Speed and Attack Speed attribute are percentages, a value of 1.1 gives the player +110% speed, a value of -0.6 -60% speed and so on.
 
