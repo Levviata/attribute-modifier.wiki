@@ -10,10 +10,10 @@ Examples:
 {
  "hbm:schrabidium_sword": {
     "attackDamage": 100.0,
-    "attackSpeed": 1
+    "attackSpeed": -0.5
   }
 }
 ```
 This modifies the
 - Damage attribute and set it as 100
-- Attack speed attribute and set it as
+- Attack speed attribute and sets it a bit faster than the average speed.
