@@ -1,3 +1,4 @@
+### Default File
 The config file is a .json file named "attributeModifiers.json", it cannot be edited in-game and must be edited with an external program like notepad++.
 
 It contains a bunch of default examples:
@@ -32,6 +33,8 @@ It contains a bunch of default examples:
   }
 }
 ```
+### Modifying
+
 You can add as many attributes as you want, but you can't repeat them.
 
 There is no set maximum or minimum value, negative values will work, but not for Attack Damage, Flying Speed, and Follow Range attributes.
