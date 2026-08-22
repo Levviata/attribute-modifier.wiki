@@ -10,7 +10,7 @@ Example:
     "attackDamage": 20,
   }
 ```
-Here I set the damage as 20.
+Here I modify the damage attribute and set it as 20.
 
 
 ### Rules
