@@ -28,8 +28,14 @@ It contains a bunch of default examples:
   "minecraft:diamond_sword": {
     "maxHealth": 10.0,
     "attackDamage": -1.0,
-    "armor": 5.0,
-    "luck": 5.0
+    "armor": 5,
+    "luck": 5
+  },
+ "minecraft:dye:11": {
+    "attackDamage": 1
+  },
+  "minecraft:wool:3": {
+    "attackDamage": 4
   }
 }
 ```
