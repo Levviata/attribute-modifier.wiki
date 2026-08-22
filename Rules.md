@@ -1,6 +1,3 @@
-
-### How to modify and how to not modify
-
 You can add as many attributes as you want, but you can't repeat them.
 
 There is no set maximum or minimum value, negative values will work, but not for Attack Damage, Flying Speed, and Follow Range attributes.
