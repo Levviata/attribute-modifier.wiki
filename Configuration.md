@@ -79,7 +79,7 @@ int harvestLevel
 
 This can be read as: "DataType AttributeName"
 
-If I'm reading this and I want to modify the Efficiency attribute of the Iron Pickaxe, I would see that for Efficiency the AttributeName is "efficiency" and that its DataType is "float" (which is important for max and minimum values)·
+If I'm reading this and I want to modify the Efficiency attribute of the Iron Pickaxe, I would see that for Efficiency the AttributeName is "efficiency" and that its DataType is "float" ([have a quick read about types](https://www.geeksforgeeks.org/java/java-data-types/))·
 
 I would write a json entry like this:
 
