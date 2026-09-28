@@ -60,4 +60,4 @@ This modifies the
   }
 }
 ```
-This modifies hbm's Nuclear Tech axe damage and tweaks three swords (config from my [modpack](https://github.com/Levviata/Levviatas-Nuclear-Tech-Modpack/releases/tag/2.3))
+This modifies hbm's Nuclear Tech axe damage and tweaks three swords (config from my [modpack](https://www.curseforge.com/minecraft/modpacks/levviatas-nuclear-tech))
