@@ -16,7 +16,7 @@ Examples:
 ```
 This modifies the
 - Damage attribute and set it as 100
-- Attack speed attribute and sets it a bit faster than the average speed.
+- Attack speed attribute and sets it a bit faster than the average speed (which is about 0.67)
 
 ## Examples
 
